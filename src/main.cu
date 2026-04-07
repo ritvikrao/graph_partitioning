@@ -17,7 +17,7 @@ static void print_usage(const char* prog)
         << " [num_vertices] [num_partitions] [edge_prob] [seed]\n"
         << "  num_vertices   — number of graph vertices       (default: 1024)\n"
         << "  num_partitions — desired partition count        (default: 4)\n"
-        << "  edge_prob      — Erdos-Renyi edge probability   (default: 0.01)\n"
+        << "  edge_prob      — Erdős–Rényi edge probability   (default: 0.01)\n"
         << "  seed           — RNG seed                       (default: 42)\n";
 }
 
